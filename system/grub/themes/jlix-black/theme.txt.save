@@ -1,0 +1,35 @@
+
+desktop-color: "#000000"
+title-text: ""
+message-color: "#000000"
+message-bg-color: "#000000"
+
+
+
+
+
++ boot_menu {
+    left = 30%
+    top = 38%
+    width = 40%
+    height = 30%
+
+    item_font = "JLIX Regular 36"
+    selected_item_font = "JLIX Regular 36"
+
+    item_color = "#888888"
+    selected_item_color = "#ffffff"
+
+    icon_width = 64
+    icon_height = 64
+
+    item_height = 104
+    item_padding = 20
+    item_spacing = 12
+    item_icon_space = 24
+
+    item_pixmap_style = "normal_*.png"
+    selected_item_pixmap_style = "select_*.png"
+
+    scrollbar = false
+}

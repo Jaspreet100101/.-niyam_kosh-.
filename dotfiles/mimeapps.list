@@ -1,0 +1,18 @@
+[Added Associations]
+inode/directory=code-oss.desktop;
+text/plain=code-oss.desktop;
+text/x-lua=code-oss.desktop;
+text/x-python=code-oss.desktop;
+text/x-shellscript=code-oss.desktop;
+
+[Default Applications]
+inode/directory=code-oss.desktop;
+text/html=vivaldi-stable.desktop
+text/plain=code-oss.desktop;
+text/x-lua=code-oss.desktop;
+text/x-python=code-oss.desktop;
+text/x-shellscript=code-oss.desktop;
+x-scheme-handler/about=vivaldi-stable.desktop
+x-scheme-handler/http=vivaldi-stable.desktop
+x-scheme-handler/https=vivaldi-stable.desktop
+x-scheme-handler/unknown=vivaldi-stable.desktop

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Type=Application
+Name=Amizone
+Exec=/opt/brave-bin/brave --profile-directory=Default --app-id=jbflejjhcbmnbhlffkiemnloicfanmmg
+Icon=/home/jaspreet/.local/share/icons/hicolor/256x256/apps/brave-jbflejjhcbmnbhlffkiemnloicfanmmg-Default.png
+StartupWMClass=crx_jbflejjhcbmnbhlffkiemnloicfanmmg

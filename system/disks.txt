@@ -1,0 +1,13 @@
+NAME        FSTYPE FSVER LABEL    UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+sda                                                                                   
+├─sda1                                                                                
+└─sda2      ntfs         HDD D    225E6ED65E6EA1F1                      268.7G    71% /run/media/jaspreet/HDD D
+zram0       swap   1     zram0    95a4164c-79d3-43cc-8cc2-ba60b87005ef                [SWAP]
+nvme0n1                                                                               
+├─nvme0n1p1 vfat   FAT32 ESP      5CD9-EE1C                                           
+├─nvme0n1p2                                                                           
+├─nvme0n1p3 ntfs         Acer     40F8DA41F8DA353E                       86.9G    69% /run/media/jaspreet/Acer
+├─nvme0n1p4 ntfs         Recovery 4AF0DABDF0DAAF07                                    
+├─nvme0n1p5 vfat   FAT32          768B-B131                             677.6M    34% /boot
+├─nvme0n1p6 ext4   1.0            34c69494-055d-4353-9526-220b46dcf627   46.9G    35% /
+└─nvme0n1p7 ext4   1.0            7859bc14-0142-4cdd-90a0-9ead8a2fe90e   84.3G    22% /home

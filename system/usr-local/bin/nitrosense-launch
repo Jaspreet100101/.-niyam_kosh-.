@@ -1,0 +1,7 @@
+#!/bin/sh
+
+cd /home/jaspreet/Linux-NitroSense || exit 1
+
+export QT_QPA_PLATFORM=wayland
+
+exec /home/jaspreet/Linux-NitroSense/.venv/bin/python main.py

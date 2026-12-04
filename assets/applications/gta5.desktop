@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Grand Theft Auto V
+Comment=Launch GTA V using Wine and NVIDIA
+Exec=/home/jaspreet/.local/bin/gta5
+Icon=applications-games
+Terminal=false
+Categories=Game;
+StartupNotify=true

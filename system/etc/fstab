@@ -1,0 +1,18 @@
+# Static information about the filesystems.
+# See fstab(5) for details.
+
+# <file system> <dir> <type> <options> <dump> <pass>
+# /dev/nvme0n1p6
+UUID=34c69494-055d-4353-9526-220b46dcf627	/         	ext4      	rw,relatime	0 1
+
+# /dev/nvme0n1p5
+UUID=768B-B131      	/boot     	vfat      	rw,relatime,fmask=0177,dmask=0077,codepage=437,iocharset=ascii,shortname=mixed,utf8,errors=remount-ro	0 2
+
+# /dev/nvme0n1p7
+UUID=7859bc14-0142-4cdd-90a0-9ead8a2fe90e	/home     	ext4      	rw,relatime	0 2
+
+# HDD D - Automatic Mount
+UUID=225E6ED65E6EA1F1 /run/media/jaspreet/HDD\040D ntfs3 defaults,nofail,uid=1000,gid=1000,umask=022,x-systemd.device-timeout=5s 0 0
+
+# Windows SSD - Automatic Mount
+UUID=40F8DA41F8DA353E /run/media/jaspreet/Acer ntfs3 defaults,nofail,uid=1000,gid=1000,umask=022,x-systemd.device-timeout=5s 0 0

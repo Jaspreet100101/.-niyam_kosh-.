@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=NitroSense
+Comment=Acer Nitro fan control and keyboard RGB
+Exec=sudo -n /usr/local/bin/nitrosense-launch
+Icon=utilities-system-monitor
+Terminal=false
+Categories=System;Settings;
+Keywords=Acer;Nitro;Fans;RGB;Keyboard;
+StartupNotify=true
